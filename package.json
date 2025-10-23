@@ -1,0 +1,46 @@
+{
+  "name": "cookie-test",
+  "version": "1.0.0",
+  "description": "A complete testing project using Mocha for login test cases",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "test": "mocha --require ts-node/register --require test/helpers/setup.ts 'test/**/*.test.ts' --timeout 5000",
+    "test:unit": "mocha --require ts-node/register --require test/helpers/setup.ts 'test/unit/**/*.test.ts' --timeout 5000",
+    "test:integration": "mocha --require ts-node/register --require test/helpers/setup.ts 'test/integration/**/*.test.ts' --timeout 5000",
+    "test:browser": "wdio run wdio.conf.js",
+    "test:browser:headless": "wdio run wdio.conf.js",
+    "test:browser:headed": "HEADLESS=false wdio run wdio.conf.js",
+    "test:watch": "mocha --require ts-node/register --require test/helpers/setup.ts 'test/**/*.test.ts' --timeout 5000 --watch",
+    "test:coverage": "echo 'Coverage removed - add back if needed'",
+    "test:coverage:report": "echo 'Coverage removed - add back if needed'",
+    "test:debug": "mocha --require ts-node/register --require test/helpers/setup.ts 'test/**/*.test.ts' --timeout 5000 --inspect-brk",
+    "lint": "echo 'ESLint removed - add back if needed'",
+    "lint:fix": "echo 'ESLint removed - add back if needed'",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "testing",
+    "mocha",
+    "login",
+    "authentication",
+    "test-automation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/mocha": "^10.0.3",
+    "@types/node": "^20.8.0",
+    "@wdio/globals": "^9.17.0",
+    "mocha": "^10.2.0",
+    "rimraf": "^5.0.5",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
